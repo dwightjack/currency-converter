@@ -34,7 +34,7 @@
     "flag-icons": "7.6.0",
     "globals": "^17.13.0",
     "lefthook": "2.2.2",
-    "netlify-cli": "26.1.0",
+    "netlify-cli": "27.20.1",
     "oxfmt": "^0.74.0",
     "postcss-html": "2.0.0",
     "svelte": "5.57.2",
