@@ -24,7 +24,7 @@
     "@playwright/test": "^1.64.1",
     "@sveltejs/vite-plugin-svelte": "7.3.1",
     "@tsconfig/svelte": "^5.0.4",
-    "@types/node": "^24.13.1",
+    "@types/node": "^26.0.0",
     "@unocss/core": "66.11.0",
     "@unocss/extractor-svelte": "66.11.0",
     "@unocss/preset-icons": "^66.11.0",
