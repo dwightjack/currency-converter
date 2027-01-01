@@ -186,8 +186,8 @@ importers:
         specifier: ^1.1.12
         version: 1.2.7
       '@netlify/functions':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 7.1.1
+        version: 7.1.1
       '@playwright/test':
         specifier: ^1.64.1
         version: 1.64.1
@@ -1364,6 +1364,10 @@ packages:
     resolution: {integrity: sha512-20zPmLS8x2VXSNQHwxj1+jJgKAec/EoeKJahIgPmTolXq2X6nEdyulHTTHHA4KzxqGTkrzTcfNzZjEkjvRyj9Q==}
     engines: {node: '>=20.6.1'}
 
+  '@netlify/cache@4.2.5':
+    resolution: {integrity: sha512-ArO1cjRaPe5yJCRc4jXI57EonTYjsTXJyAUzqAmH5zDQIN3veDN28qsIFwleHGXI1teyS5qa8gjPb3igUyOjHw==}
+    engines: {node: '>=22.12.0'}
+
   '@netlify/config@24.6.0':
     resolution: {integrity: sha512-bR2FhZiWFz+EIQBl/T9p9lRNBuInYqWtqtGQywwM1dkvNI2ViSQBmeEDY/qXh9EECB8g2f7ZBC2sF4KeNGtX0w==}
     engines: {node: '>=18.14.0'}
@@ -1410,6 +1414,10 @@ packages:
   '@netlify/functions@5.3.0':
     resolution: {integrity: sha512-FP+xCoZMkMOUsKa4UdG/oiK/2md1/TxuXvqqieaMVMgDbFFMaHI8h0oHCViUY73kPbKV6HyzayaSXGYXKpBSoQ==}
     engines: {node: '>=18.0.0'}
+
+  '@netlify/functions@7.1.1':
+    resolution: {integrity: sha512-LCfz+px+NaCYsIwMVtiinWtLThPndVJfP92cp3smT+nEVr4tNnt+HfftUbZEa//ID2hDjZxwIkB9D1aROBMV+g==}
+    engines: {node: '>=22.12.0'}
 
   '@netlify/git-utils@6.0.4':
     resolution: {integrity: sha512-yp5WucNt1PGV+qG9Bq/qXPHZyl375s2AfB7bdoCFi7VeHZzCJ4bZJB9OpWf8lwNKqzkc2njYygNo5kwKavzY/w==}
@@ -1537,6 +1545,10 @@ packages:
     resolution: {integrity: sha512-cW8weDvsKV7zfia2m5EcBy6KILGoPD+eYZ3qWNGnIo05DGF28goPES0xKSDkNYgAF/2rRSIhie2qcBhbGVgSRg==}
     engines: {node: ^18.14.0 || >=20}
 
+  '@netlify/runtime-utils@3.2.1':
+    resolution: {integrity: sha512-T1wWlCeWKm9BtOeEzX6NIo6E3k2EP6cDuJKSSW9fXtfVh9WRif7BDeSz5Ie521Y6VW7541uyXpULkZCuTGrKGQ==}
+    engines: {node: '>=22.12.0'}
+
   '@netlify/runtime@4.1.25':
     resolution: {integrity: sha512-+RKE+oaygMDyp1ybcseQRT/OMVkiNOgUDfM0Q4+Nwl+vMGCZavmHKIAkGWRWlduw8UUcA094xSoHNcLQWCFgjg==}
     engines: {node: '>=20.6.1'}
@@ -1552,6 +1564,10 @@ packages:
   '@netlify/types@2.8.0':
     resolution: {integrity: sha512-8/g0Pt6y6wXj5Ia5eeYLiXhRfWeqZXGXpGFeCiiQdUOem+FPtXdA4+YdGxqzWc7D0AvptKSO01KGeeVWHSu8Kg==}
     engines: {node: ^18.14.0 || >=20}
+
+  '@netlify/types@4.1.0':
+    resolution: {integrity: sha512-7ZEBvOy3HeOLXfEyFRv22+OZEWXH6AzPckPt6W9chKDKIchOlwgDwdWDbP+SwomRMa6tuu8b1y+mrKCf1C34/Q==}
+    engines: {node: '>=22.12.0'}
 
   '@netlify/zip-it-and-ship-it@14.7.0':
     resolution: {integrity: sha512-SgqHGUTuPkarP5vpnjVKihsQAt7zQPfp+RjgpE+vJdW4tjJUEC3i6h954mE+3Mm7UZTF5xVRMMUJPi+d7oIiug==}
@@ -8059,6 +8075,10 @@ snapshots:
     dependencies:
       '@netlify/runtime-utils': 2.3.0
 
+  '@netlify/cache@4.2.5':
+    dependencies:
+      '@netlify/runtime-utils': 3.2.1
+
   '@netlify/config@24.6.0':
     dependencies:
       '@iarna/toml': 2.2.5
@@ -8232,6 +8252,11 @@ snapshots:
     dependencies:
       '@netlify/types': 2.8.0
 
+  '@netlify/functions@7.1.1':
+    dependencies:
+      '@netlify/cache': 4.2.5
+      '@netlify/types': 4.1.0
+
   '@netlify/git-utils@6.0.4':
     dependencies:
       execa: 8.0.1
@@ -8367,6 +8392,8 @@ snapshots:
 
   '@netlify/runtime-utils@2.3.0': {}
 
+  '@netlify/runtime-utils@3.2.1': {}
+
   '@netlify/runtime@4.1.25(supports-color@10.2.2)':
     dependencies:
       '@netlify/blobs': 10.7.9(supports-color@10.2.2)
@@ -8385,6 +8412,8 @@ snapshots:
       mime-types: 3.0.2
 
   '@netlify/types@2.8.0': {}
+
+  '@netlify/types@4.1.0': {}
 
   '@netlify/zip-it-and-ship-it@14.7.0(rollup@4.61.1)(supports-color@10.2.2)':
     dependencies:
